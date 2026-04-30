@@ -1,5 +1,5 @@
 # AI-Fluency-for-EduSavvy
-AI-powered learning assistant designed for East African students, leveraging the 4D Fluency Framework to deliver culturally relevant, curriculum-aligned, and low-bandwidth educational support
+AI-powered learning assistant designed for East African students, leveraging the 4D Fluency Framework to deliver culturally relevant, curriculum aligned, and low bandwidth educational support
 
          introduction
 AI fluency matters in African education because context is everything. Students learn best when content reflects their environment, language, and culture. Without fluency, AI produces irrelevant or confusing outputs. Applying the 4D Framework ensures AI becomes a helpful co-teacher—localized, accurate, and inclusive for diverse learners across East Africa.
